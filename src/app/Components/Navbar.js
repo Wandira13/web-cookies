@@ -40,8 +40,8 @@ export default function Navbar() {
         <div className="md:hidden px-4 pb-4 space-y-2 bg-orange-300">
           <a href="/" className="block hover:text-yellow-100">Home</a>
           <a href="#about" className="block hover:text-yellow-100">About</a>
-          <a href="#produk" className="block hover:text-yellow-100">Produk</a>
-          <a href="#contact" className="block hover:text-yellow-100">Contact</a>
+          <a href="/produk" className="block hover:text-yellow-100">Produk</a>
+          <a href="/Contact" className="block hover:text-yellow-100">Contact</a>
         </div>
       )}
     </nav>
